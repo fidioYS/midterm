@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="utf-8">
+    <title>意見回饋</title>
+</head>
+<body>
+    <h1>意見回饋表單</h1>
+    <form>
+        <div>
+            <label for="name">姓名：</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        
+        <br>
+        
+        <div>
+            <label for="email">電子郵件：</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        
+        <br>
+        
+        <div>
+            <label for="category">問題分類：</label>
+            <select id="category" name="category" required>
+                <option value="">請選擇分類</option>
+                <option value="product">產品相關</option>
+                <option value="service">服務相關</option>
+                <option value="technical">技術支援</option>
+                <option value="other">其他</option>
+            </select>
+        </div>
+        
+        <br>
+        
+        <div>
+            <label for="description">問題描述：</label>
+            <br>
+            <textarea id="description" name="description" rows="5" cols="40" required></textarea>
+        </div>
+        
+        <br>
+        
+        <div>
+            <button type="submit">提交</button>
+            <button type="reset">重設</button>
+        </div>
+    </form>
+</body>
+</html>
+
